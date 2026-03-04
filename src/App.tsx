@@ -2,7 +2,7 @@ import { useRef, useEffect, useState, useCallback } from 'react'
 import brainImg from './hf_20260304_071852_1ae8616a-6450-438c-879a-667338653c81-removebg-preview.png'
 import './App.css'
 
-const CA = '6kY1LPWrDhWcpKg5UduNJ8N5nasdBnnW4zJ6au4Jpump'
+const CA = 'GnQpgbuk43GLSkHmGTiUqACt4GQY1pWTgZRLtKowpump'
 const DEX_URL = `https://pump.fun/coin/${CA}`
 const TWITTER_URL = 'https://x.com/host__dev'
 
