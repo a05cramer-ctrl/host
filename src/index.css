@@ -1,0 +1,50 @@
+:root {
+  --bg:          #030303;
+  --bg-card:     rgba(12,12,12,0.6);
+  --gold:        #d4af37;
+  --gold-hi:     #ffd54f;
+  --gold-bright: #fff3b0;
+  --gold-lo:     #8c6d1f;
+  --gold-glow:   rgba(212,175,55,0.5);
+  --gold-ghost:  rgba(212,175,55,0.06);
+  --text:        #f5f2eb;
+  --muted:       #6b6b6b;
+  --font-head:   'Syne', 'Orbitron', sans-serif;
+  --font-mono:   'JetBrains Mono', monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-head);
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+#root { min-height: 100vh; }
+
+h1, h2, h3 {
+  font-family: var(--font-head);
+  margin: 0;
+}
+
+p { margin: 0; }
+
+a {
+  color: var(--gold-hi);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+a:hover { color: var(--gold-bright); }
+
+code {
+  font-family: var(--font-mono);
+  color: var(--gold-hi);
+  font-size: 0.9em;
+}

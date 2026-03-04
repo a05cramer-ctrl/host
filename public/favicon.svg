@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd54f"/>
+      <stop offset="100%" stop-color="#b8860b"/>
+    </linearGradient>
+  </defs>
+  <!-- Brain: two lobes merged -->
+  <ellipse cx="14" cy="14" rx="8" ry="10" fill="url(#gold)"/>
+  <ellipse cx="18" cy="14" rx="8" ry="10" fill="url(#gold)"/>
+  <ellipse cx="16" cy="22" rx="4" ry="3" fill="url(#gold)"/>
+</svg>
