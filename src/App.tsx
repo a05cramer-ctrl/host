@@ -2,9 +2,9 @@ import { useRef, useEffect, useState, useCallback } from 'react'
 import brainImg from './hf_20260304_071852_1ae8616a-6450-438c-879a-667338653c81-removebg-preview.png'
 import './App.css'
 
-const DEX_URL = 'https://pump.fun/coin/9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin'
-const CONTRACT_ADDRESS = '9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin'
-const TWITTER_URL = 'https://x.com/' // update with actual handle
+const CA = '6kY1LPWrDhWcpKg5UduNJ8N5nasdBnnW4zJ6au4Jpump'
+const DEX_URL = `https://pump.fun/coin/${CA}`
+const TWITTER_URL = 'https://x.com/host__dev'
 
 const FEATURES = [
   { icon: '↻', title: 'Auto Reinvest', desc: 'Every fee the dev claims is pumped straight back into $HOST. Zero leakage.' },
@@ -29,7 +29,7 @@ export default function App() {
   const [caCopied, setCaCopied] = useState(false)
 
   const copyCa = () => {
-    navigator.clipboard.writeText(CONTRACT_ADDRESS)
+    navigator.clipboard.writeText(CA)
     setCaCopied(true)
     setTimeout(() => setCaCopied(false), 2000)
   }
